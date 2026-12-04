@@ -16,13 +16,8 @@
 
 ---
 
-## 🌸 A little about me
-
-<table>
-  <tr>
-<td valign="middle" width="70%">
-
-<p>🌍 <strong>Beyond code:</strong></p>
+<details>
+  <summary>🌍 <strong>Beyond code:</strong> <em>(Click to inspect)</em></summary>
 
 <pre>
 404 404 404   404 404 404   404 404 404    404 404    404 404 404
@@ -32,7 +27,8 @@
 404 404 404   404     404   404     404    404 404    404     404
 </pre>
 
-</td>
+  <p><em>Life outside the terminal could not be loaded. Please touch grass and try again.</em></p>
+</details>
     <td align="center" valign="middle" width="30%">
       <a href="https://pin.it/7GUC7DP8x">
         <img src="./assets/pinterest-cat.gif"
