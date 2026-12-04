@@ -16,8 +16,11 @@
 
 ---
 
-<details>
-  <summary>🌍 <strong>Beyond code:</strong> <em>(Click to inspect)</em></summary>
+<table>
+  <tr>
+    <td valign="top" width="70%">
+      <details open>
+        <summary>🌍 <strong>Beyond code:</strong> <em>(Click to toggle)</em></summary>
 
 <pre>
 404 404 404   404 404 404   404 404 404    404 404    404 404 404
@@ -27,8 +30,9 @@
 404 404 404   404     404   404     404    404 404    404     404
 </pre>
 
-  <p><em>Life outside the terminal could not be loaded. Please touch grass and try again.</em></p>
-</details>
+        <p><em>Life outside the terminal could not be loaded. Please touch grass and try again.</em></p>
+      </details>
+    </td>
     <td align="center" valign="middle" width="30%">
       <a href="https://pin.it/7GUC7DP8x">
         <img src="./assets/pinterest-cat.gif"
