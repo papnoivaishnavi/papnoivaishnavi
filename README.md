@@ -22,18 +22,15 @@
   <tr>
 <td valign="middle" width="70%">
 
-  <p>🌍 <strong>Beyond code:</strong></p>
+<p>🌍 <strong>Beyond code:</strong></p>
 
-  <ul>
-    <li>Anime enthusiast — <em>Hunter x Hunter</em> has a special place on my list.</li>
-    <li>Learning languages: Korean 🇰🇷, Japanese 🇯🇵, and French 🇫🇷.</li>
-    <li>Always curious about different cultures, ideas, and perspectives.</li>
-    <li>Enjoy discovering opportunities, meeting new people, and learning something unexpected along the way.</li>
-  </ul>
-
-  <p>I believe there's always something new to discover, build, or learn.</p>
-
-  <p><strong>Thanks for stopping by. Nice to have ya!</strong> ✨</p>
+<pre>
+404 404 404   404 404 404   404 404 404    404 404    404 404 404
+404           404     404   404     404   404   404   404     404
+404 404       404 404 404   404 404 404   404   404   404 404 404
+404           404   404     404   404     404   404   404   404
+404 404 404   404     404   404     404    404 404    404     404
+</pre>
 
 </td>
     <td align="center" valign="middle" width="30%">
